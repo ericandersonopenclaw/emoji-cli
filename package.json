@@ -1,0 +1,12 @@
+{
+  "name": "emoji-cli",
+  "version": "0.1.0",
+  "description": "Random emoji CLI",
+  "bin": {
+    "emoji": "./emoji.js"
+  },
+  "main": "emoji.js",
+  "keywords": ["emoji", "cli"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
